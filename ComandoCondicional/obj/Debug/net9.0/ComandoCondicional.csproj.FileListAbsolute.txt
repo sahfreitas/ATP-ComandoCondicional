@@ -1,0 +1,14 @@
+C:\Users\1442428\Downloads\ComandoCondicional\obj\Debug\net9.0\ComandoCondicional.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1442428\Downloads\ComandoCondicional\obj\Debug\net9.0\ComandoCondicional.AssemblyInfoInputs.cache
+C:\Users\1442428\Downloads\ComandoCondicional\obj\Debug\net9.0\ComandoCondicional.AssemblyInfo.cs
+C:\Users\1442428\Downloads\ComandoCondicional\obj\Debug\net9.0\ComandoCondicional.csproj.CoreCompileInputs.cache
+C:\Users\1442428\Downloads\ComandoCondicional\bin\Debug\net9.0\ComandoCondicional.exe
+C:\Users\1442428\Downloads\ComandoCondicional\bin\Debug\net9.0\ComandoCondicional.deps.json
+C:\Users\1442428\Downloads\ComandoCondicional\bin\Debug\net9.0\ComandoCondicional.runtimeconfig.json
+C:\Users\1442428\Downloads\ComandoCondicional\bin\Debug\net9.0\ComandoCondicional.dll
+C:\Users\1442428\Downloads\ComandoCondicional\bin\Debug\net9.0\ComandoCondicional.pdb
+C:\Users\1442428\Downloads\ComandoCondicional\obj\Debug\net9.0\ComandoCondicional.dll
+C:\Users\1442428\Downloads\ComandoCondicional\obj\Debug\net9.0\refint\ComandoCondicional.dll
+C:\Users\1442428\Downloads\ComandoCondicional\obj\Debug\net9.0\ComandoCondicional.pdb
+C:\Users\1442428\Downloads\ComandoCondicional\obj\Debug\net9.0\ComandoCondicional.genruntimeconfig.cache
+C:\Users\1442428\Downloads\ComandoCondicional\obj\Debug\net9.0\ref\ComandoCondicional.dll
